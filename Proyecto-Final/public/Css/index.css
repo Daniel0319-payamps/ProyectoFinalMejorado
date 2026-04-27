@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'inter', sans-serif;
+}
+
+
+
+#header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    height: 100px;
+    width: stretch;
+    background-color: black;
+    justify-content: start;
+    box-shadow: 
+    inset rgb(44, 44, 44) 0px -8px 10px;
+    position:fixed;
+}
+
+.VehiculosHeader {
+    height: 45px;
+    width: 165px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 
+    inset rgb(34, 34, 34) 0px -2px 6px,
+    inset rgb(153, 153, 153) 0px -5px 8px;
+    border-radius: 15px;
+    margin-left: 40px;
+    transform: scale(1);
+    transition: 0.5s;
+}
+
+.VehiculosHeader h3 {
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 200;
+    font-size: 22px;
+    font-display: block;
+}
+
+.VehiculosHeader:hover {
+    box-shadow: 
+    inset rgb(182, 182, 182) 0px -2px 6px,
+    inset rgb(216, 216, 216) 0px -5px 8px,
+    rgb(46, 46, 46) 0px -1px 8px,
+    rgb(31, 31, 31) 0px 1px 8px;
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+
+
+#imagenHeader {
+    height: 80px;
+    width: 280px;
+    margin-left: 18px;
+    transform: scale(1);
+    transition: 0.5s;
+}
+
+#imagenHeader:hover{
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+
+#imagenFondo {
+    height: 1000px;
+    width: auto;
+}
